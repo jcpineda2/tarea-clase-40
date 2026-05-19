@@ -18,6 +18,12 @@ export const crearReserva = async (datos) => {
   return respuesta.data;
 };
 
+export const actualizarReserva = async (id, datos) => {
+  const respuesta = await api.put(`/reservas/${id}`, datos);
+
+  return respuesta.data;
+};
+
 export const eliminarReserva = async (id) => {
   const respuesta = await api.delete(`/reservas/${id}`);
 
