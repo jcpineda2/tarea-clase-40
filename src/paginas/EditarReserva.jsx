@@ -292,42 +292,6 @@ export const EditarReserva = () => {
                         </div>
                     </form>
 
-                    <aside className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-                        <p className="text-sm font-bold uppercase tracking-[0.3em] text-blue-600">
-                            Información
-                        </p>
-
-                        <h2 className="mt-2 text-xl font-black text-slate-950">
-                            Edición de reserva
-                        </h2>
-
-                        <div className="mt-5 space-y-4 text-sm leading-6 text-slate-600">
-                            <p>
-                                Esta pantalla primero consulta el detalle con{" "}
-                                <span className="font-semibold text-slate-800">
-                                    GET /reservas/:id
-                                </span>{" "}
-                                y luego actualiza con{" "}
-                                <span className="font-semibold text-slate-800">
-                                    PUT /reservas/:id
-                                </span>
-                                .
-                            </p>
-
-                            <div className="rounded-2xl bg-slate-50 p-4">
-                                <p className="font-bold text-slate-800">Datos enviados</p>
-
-                                <pre className="mt-3 overflow-x-auto text-xs text-slate-600">
-                                    {`{
-  "lugar": "...",
-  "solicitante": "...",
-  "fecha_ini": "YYYY-MM-DD",
-  "fecha_fin": "YYYY-MM-DD"
-}`}
-                                </pre>
-                            </div>
-                        </div>
-                    </aside>
                 </section>
             )}
         </Layout>

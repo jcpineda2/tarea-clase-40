@@ -3,6 +3,7 @@ import Swal from "sweetalert2";
 import { Layout } from "../componentes/layout/Layout";
 import { ReservaCard } from "../componentes/reservas/ReservaCard";
 import { Link } from "react-router-dom";
+import { useAuth } from "../contextos/AuthContext";
 import {
     eliminarReserva,
     listarReservas,
@@ -12,6 +13,7 @@ export const Reservas = () => {
     const [reservas, setReservas] = useState([]);
     const [cargando, setCargando] = useState(true);
     const [error, setError] = useState("");
+    const { autenticado } = useAuth();
 
     const cargarReservas = async () => {
         try {
@@ -107,13 +109,14 @@ export const Reservas = () => {
                         >
                             Actualizar listado
                         </button>
-
-                        <Link
-                            to="/reservas/nueva"
-                            className="inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-300"
-                        >
-                            Nueva reserva
-                        </Link>
+                        {autenticado && (
+                            <Link
+                                to="/reservas/nueva"
+                                className="inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800 focus:outline-none focus:ring-4 focus:ring-slate-300"
+                            >
+                                Nueva reserva
+                            </Link>
+                        )}
                     </div>
                 </div>
             </section>

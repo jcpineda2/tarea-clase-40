@@ -211,41 +211,6 @@ export const CrearReserva = () => {
                         </Boton>
                     </div>
                 </form>
-
-                <aside className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-                    <p className="text-sm font-bold uppercase tracking-[0.3em] text-blue-600">
-                        Ayuda
-                    </p>
-
-                    <h2 className="mt-2 text-xl font-black text-slate-950">
-                        Datos requeridos
-                    </h2>
-
-                    <div className="mt-5 space-y-4 text-sm leading-6 text-slate-600">
-                        <p>
-                            El backend requiere el lugar, el nombre del solicitante, la fecha
-                            de inicio y la fecha de finalización.
-                        </p>
-
-                        <div className="rounded-2xl bg-slate-50 p-4">
-                            <p className="font-bold text-slate-800">Formato enviado</p>
-
-                            <pre className="mt-3 overflow-x-auto text-xs text-slate-600">
-                                {`{
-                                  "lugar": "...",
-                                  "solicitante": "...",
-                                  "fecha_ini": "YYYY-MM-DD",
-                                  "fecha_fin": "YYYY-MM-DD"
-                                }`}
-                            </pre>
-                        </div>
-
-                        <p>
-                            Por ahora no agregamos horarios porque tu modelo de MongoDB actual
-                            todavía no guarda `horaInicio` ni `horaFin`.
-                        </p>
-                    </div>
-                </aside>
             </section>
         </Layout>
     );
