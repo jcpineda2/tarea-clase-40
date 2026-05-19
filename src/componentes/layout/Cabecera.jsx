@@ -27,10 +27,9 @@ export const Cabecera = () => {
           <NavLink
             to="/reservas"
             className={({ isActive }) =>
-              `rounded-xl px-3 py-2 text-sm font-semibold transition ${
-                isActive
-                  ? "bg-slate-900 text-white"
-                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-950"
+              `rounded-xl px-3 py-2 text-sm font-semibold transition ${isActive
+                ? "bg-slate-900 text-white"
+                : "text-slate-600 hover:bg-slate-100 hover:text-slate-950"
               }`
             }
           >
@@ -41,10 +40,9 @@ export const Cabecera = () => {
             <NavLink
               to="/reservas/nueva"
               className={({ isActive }) =>
-                `rounded-xl px-3 py-2 text-sm font-semibold transition ${
-                  isActive
-                    ? "bg-slate-900 text-white"
-                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-950"
+                `rounded-xl px-3 py-2 text-sm font-semibold transition ${isActive
+                  ? "bg-slate-900 text-white"
+                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-950"
                 }`
               }
             >
@@ -63,6 +61,19 @@ export const Cabecera = () => {
             >
               Iniciar sesión
             </Link>
+          )}
+          {autenticado && (
+            <NavLink
+              to="/usuarios"
+              className={({ isActive }) =>
+                `rounded-xl px-3 py-2 text-sm font-semibold transition ${isActive
+                  ? "bg-slate-900 text-white"
+                  : "text-slate-600 hover:bg-slate-100 hover:text-slate-950"
+                }`
+              }
+            >
+              Usuarios
+            </NavLink>
           )}
         </nav>
       </div>

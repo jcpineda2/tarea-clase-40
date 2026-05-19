@@ -6,6 +6,10 @@ import { EditarReserva } from "./paginas/EditarReserva";
 import { Inicio } from "./paginas/Inicio";
 import { Login } from "./paginas/Login";
 import { Reservas } from "./paginas/Reservas";
+import { Usuarios } from "./paginas/Usuarios";
+import { CrearUsuario } from "./paginas/CrearUsuario";
+import { EditarUsuario } from "./paginas/EditarUsuario";
+import { DetalleUsuario } from "./paginas/DetalleUsuario";
 
 export default function App() {
   return (
@@ -30,6 +34,39 @@ export default function App() {
           element={
             <RutaProtegida>
               <EditarReserva />
+            </RutaProtegida>
+          }
+        />
+        <Route
+          path="/usuarios"
+          element={
+            <RutaProtegida>
+              <Usuarios />
+            </RutaProtegida>
+          }
+        />
+        <Route
+          path="/usuarios/nuevo"
+          element={
+            <RutaProtegida>
+              <CrearUsuario />
+            </RutaProtegida>
+          }
+
+        />
+        <Route
+          path="/usuarios/:id/editar"
+          element={
+            <RutaProtegida>
+              <EditarUsuario />
+            </RutaProtegida>
+          }
+        />
+        <Route
+          path="/usuarios/:id"
+          element={
+            <RutaProtegida>
+              <DetalleUsuario />
             </RutaProtegida>
           }
         />
